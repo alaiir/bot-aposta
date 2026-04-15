@@ -1,0 +1,6 @@
+python-telegram-bot
+pandas
+numpy
+scipy
+requests
+tabulate
